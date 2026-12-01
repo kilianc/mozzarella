@@ -68,7 +68,7 @@
     "ts-jest": "29.4.15",
     "typescript": "npm:@typescript/typescript6@6.0.2",
     "typescript-eslint": "8.74.0",
-    "zustand": "5.0.16"
+    "zustand": "5.1.0"
   },
   "peerDependencies": {
     "immer": ">=6.0.0",
